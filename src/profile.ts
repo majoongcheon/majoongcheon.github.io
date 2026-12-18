@@ -228,6 +228,15 @@ export const profile: Profile = {
   projects: [
     {
       category: 'coding',
+      name: 'combo-diagram: PowerPoint 에서 고칠 수 있는 그림을 만드는 Claude Code 스킬',
+      affiliation: '개인 · 공개 저장소(MIT) · 2026.12',
+      description:
+        '유스케이스 · 순서 · 구성 · 판정 그림을 PlantUML 문법으로 내용만 쓰면 배치는 자동으로 하고, SVG · PNG 와 PowerPoint 에서 글자 · 색 · 위치를 바로 고칠 수 있는 도형 pptx 로 만드는 Claude Code 스킬입니다. 순서 그림은 글자 길이로 간격을 정하고 나머지는 Graphviz 가 배치하며, 색 · 상자 스타일은 diagram-design(MIT)을 참고했습니다. 내용이 많아 글자가 작아질 때는 슬라이드를 키워 글자 크기를 지키는 옵션(--size grow)도 두었습니다. 미니프로젝트 계획서 · 발표 그림을 그리며 다듬었고, 다른 교육생도 쓸 수 있게 공개했습니다. 스타일 · 기본값 · 공개 범위는 제가 정했고, 코드와 문서는 Claude Code 에 지시해 작성했습니다.',
+      url: 'https://github.com/majoongcheon/combo-diagram',
+      tags: ['Claude Code 스킬', 'Python', 'python-pptx', 'Graphviz', 'PlantUML', 'MIT', '개인'],
+    },
+    {
+      category: 'coding',
       name: '버스야 언제 올꺼니?: 대전 버스 도착시간 보정 API',
       affiliation: 'ABC 부트캠프 미니프로젝트5 · ML 시스템 클라우드 배포 과정 · 개인 · 2026.11',
       description:
