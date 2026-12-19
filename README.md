@@ -1,6 +1,6 @@
 # majoongcheon.github.io
 
-조성기의 자기소개 페이지 소스입니다. 연구원(고체물리 박사 · 장비 운용)에서 MLOps 개발로 넘어오며 한 프로젝트와 경력을 한 페이지에 정리했습니다.
+조성기의 자기소개 페이지 소스입니다. 연구원(고체물리 박사 · 장비 운용)에서 MLOps 개발로 넘어오며 진행한 프로젝트와 경력을 한 페이지에 정리했습니다.
 
 - 페이지: https://majoongcheon.github.io
 - GitHub: https://github.com/majoongcheon
@@ -21,9 +21,9 @@
 | 프로젝트 | 한 줄 소개 | 저장소 |
 |---|---|---|
 | combo-diagram | PlantUML 문법으로 쓴 그림을 PowerPoint 에서 고칠 수 있는 도형으로 만드는 MCP 서버 · CLI | [majoongcheon/combo-diagram](https://github.com/majoongcheon/combo-diagram) |
-| 버스야 언제 올꺼니? | 대전 버스 도착 안내(BIS)의 오차를 예측해 보정하는 API, 매일 재학습 · 자동 배포 | [majoongcheon/D_bus_eta_aws](https://github.com/majoongcheon/D_bus_eta_aws) |
+| 버스야 언제 올꺼니? | 대전 버스 도착 안내(BIS)의 오차를 예측해 보정하는 API, 매일 재학습 · 자동 배포 | [majoongcheon/D_bus_eta_aws](https://github.com/majoongcheon/D_bus_eta_aws) (비공개) |
 | Klassic 재구성 | 국악보 변환 · 편집 서비스를 Docker Compose 컨테이너 환경으로 다시 구성(팀장) | [K-lassic/Klassic](https://github.com/K-lassic/Klassic) |
-| Klassic 1차 | 오선보 · 정간보 인식과 국악기 연주 서빙 플랫폼 | [majoongcheon/project2610](https://github.com/majoongcheon/project2610) |
+| Klassic 1차 | 오선보 · 정간보 인식과 국악기 연주 서빙 플랫폼 | [majoongcheon/project2610](https://github.com/majoongcheon/project2610) (비공개) |
 | 곁, 돌봄의 무게를 읽다 | 발달장애인 보호자 돌봄부담 7문항 진단과 복지서비스 안내(팀장) | [majoongcheon/project2608](https://github.com/majoongcheon/project2608) |
 
 자세한 설명은 페이지의 프로젝트 카드에 있습니다.
