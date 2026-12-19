@@ -228,12 +228,12 @@ export const profile: Profile = {
   projects: [
     {
       category: 'coding',
-      name: 'combo-diagram: PowerPoint 에서 고칠 수 있는 그림을 만드는 Claude Code 스킬',
+      name: 'combo-diagram: PowerPoint 에서 고칠 수 있는 그림을 만드는 MCP 서버 · Claude Code 스킬',
       affiliation: '개인 · 공개 저장소(MIT) · 2026.12',
       description:
-        '유스케이스 · 순서 · 구성 · 판정 그림을 PlantUML 문법으로 내용만 쓰면 배치는 자동으로 하고, SVG · PNG 와 PowerPoint 에서 글자 · 색 · 위치를 바로 고칠 수 있는 도형 pptx 로 만드는 Claude Code 스킬입니다. 순서 그림은 글자 길이로 간격을 정하고 나머지는 Graphviz 가 배치하며, 색 · 상자 스타일은 diagram-design(MIT)을 참고했습니다. 내용이 많아 글자가 작아질 때는 슬라이드를 키워 글자 크기를 지키는 옵션(--size grow)도 두었습니다. 미니프로젝트 계획서 · 발표 그림을 그리며 다듬었고, 다른 교육생도 쓸 수 있게 공개했습니다. 스타일 · 기본값 · 공개 범위는 제가 정했고, 코드와 문서는 Claude Code 에 지시해 작성했습니다.',
+        '유스케이스 · 순서 · 구성 · 판정 그림을 PlantUML 문법으로 내용만 쓰면 배치는 자동으로 하고, SVG · PNG 와 PowerPoint 에서 글자 · 색 · 위치를 바로 고칠 수 있는 도형 pptx 로 만드는 도구입니다. 상자는 PowerPoint 도형이고 화살표는 상자에 붙은 연결선이라, 상자를 옮기면 선이 따라옵니다. 처음에는 Python 스킬로 만들었고, Node.js 로 다시 써서 Claude Code · Claude Desktop 같은 AI 도우미가 부르는 MCP 서버와 명령줄(CLI)로 쓰게 했습니다. 그릴 때마다 채움 · 작은 글자 · 넘침 · 글 겹침을 검사해 글로 돌려주므로, AI 가 그림을 보지 않고도 고쳐 다시 그립니다. class · 상태 · ERD 처럼 직접 배치하지 않는 그림은 내 PC 의 PlantUML 이 배치한 결과를 가져와 고칠 수 있는 도형으로 다시 그리고, 발표 덱의 색표로 색을 맞추거나 이미 있는 pptx 의 그림 자리에 크기를 맞춰 넣을 수도 있습니다. Windows · macOS · Linux 에서 GitHub Actions 로 자동 시험하며, 자료를 외부 서비스로 보내지 않습니다. 색 · 상자 스타일은 diagram-design(MIT)을 참고했습니다. 미니프로젝트 계획서 · 발표 그림을 그리며 다듬었고, 다른 교육생도 쓸 수 있게 공개했습니다. 만들 기능 · 스타일 · 기본값 · 공개 범위는 제가 정했고, 코드와 문서는 Claude Code 에 지시해 작성했습니다.',
       url: 'https://github.com/majoongcheon/combo-diagram',
-      tags: ['Claude Code 스킬', 'Python', 'python-pptx', 'Graphviz', 'PlantUML', 'MIT', '개인'],
+      tags: ['MCP 서버', 'Claude Code 스킬', 'Node.js', 'PowerPoint(pptx)', 'Graphviz', 'PlantUML', 'GitHub Actions', 'MIT', '개인'],
     },
     {
       category: 'coding',
