@@ -184,13 +184,13 @@ export const profile: Profile = {
     { title: 'Sensitive optical bio-sensing of p-type WSe2 hybridized with fluorescent dye attached DNA by doping and de-doping effects', journal: 'Nanotechnology', detail: '28, 435501', year: 2017, firstAuthor: false },
     { title: 'Optically active charge transfer in hybrids of Alq3 nanoparticles and MoS2 monolayer', journal: 'Nanotechnology', detail: '28, 185702', year: 2017, firstAuthor: false },
     { title: 'Enhanced Local and Nonlocal Photoluminescence of Organic Rubrene Microrods using Surface Plasmon of Gold Nanoparticles: Applications to Ultrasensitive and Remote Biosensing', journal: 'Journal of Physical Chemistry C', detail: '120(21), 11612', year: 2016, firstAuthor: false },
-    { title: 'Abnormal behavior of optical signal transfer in π-conjugated organic microplates and focused electron-beam-treated nanorods', journal: 'Synthetic Metals', detail: '216, 59', year: 2015, firstAuthor: false },
+    { title: 'Abnormal behavior of optical signal transfer in π-conjugated organic microplates and focused electron-beam-treated nanorods', journal: 'Synthetic Metals', detail: '216, 59', year: 2016, firstAuthor: false },
     { title: 'Dual-mode waveguiding of Raman and luminescence signals in a crystalline organic microplate', journal: 'Journal of Materials Chemistry C', detail: '2, 6077–6083', year: 2014, firstAuthor: true },
     { title: 'Photoluminescence and Optical Waveguiding Characteristics of Bisalkoxy Tin(IV) Porphyrin Microcrystals', journal: 'Chemistry – An Asian Journal', detail: '7, 2768–2771', year: 2012, firstAuthor: true },
     { title: 'Luminescence, charge mobility, and optical waveguiding of two-dimensional organic rubrene nanosheets: Comparison with one-dimensional nanorods', journal: 'Organic Electronics', detail: '13, 2047', year: 2012, firstAuthor: false },
     { title: 'Polarized photoluminescence characteristics of rubrene sheets with nanometer thickness', journal: 'Physical Review B', detail: '86, 075416', year: 2012, firstAuthor: false },
     { title: 'Photoresponsive ambipolar transport characteristics of organic thin film transistors using soluble HB-ant-THT and PCBM composites', journal: 'Synthetic Metals', detail: '162, 332', year: 2012, firstAuthor: false },
-    { title: 'Nanojunction in conducting polypyrrole single nanowire made by focused electron beam: charge transport characteristics', journal: 'Journal of Applied Physics', detail: '110, 024308', year: 2011, firstAuthor: false },
+    { title: 'Nanojunctions in conducting polypyrrole single nanowire made by focused electron beam: charge transport characteristics', journal: 'Journal of Applied Physics', detail: '110, 024308', year: 2011, firstAuthor: false },
     { title: 'Nanoscale optical and photoresponsive electrical properties of P3HT and PCBM composite nanowires', journal: 'Organic Electronics', detail: '12, 1695', year: 2011, firstAuthor: false },
     { title: 'Highly bright and sharp light emission of a single nanoparticle of crystalline rubrene', journal: 'Journal of Materials Chemistry', detail: '21, 8002', year: 2011, firstAuthor: false },
     { title: 'Fine Characteristics Tailoring of Organic and Inorganic Nanowires Using Focused Electron-Beam Irradiation', journal: 'Angewandte Chemie International Edition', detail: '50, 3734', year: 2011, firstAuthor: false },
@@ -241,7 +241,7 @@ export const profile: Profile = {
       affiliation: 'ABC 부트캠프 미니프로젝트5 · ML 시스템 클라우드 배포 과정 · 개인 · 2026.11',
       description:
         '대전 시내버스 도착 안내(BIS)가 실제와 얼마나 틀릴지 예측해 보정한 도착 시각을 돌려주는 API 입니다. 공공 API 도착정보를 60초마다 모아 실제 도착 시각을 판정하고, 매일 새벽 자동으로 다시 학습해 두 기준선(BIS 그대로 · 평균 지연 보정)보다 오차가 작을 때만 새 모델로 승격합니다. AWS Lightsail 서버와 버킷, GitHub Actions 와 서버의 self-hosted 러너로 배포 · 롤백까지 자동화했고, 고정 시험에서 오차(MAE)가 BIS 보다 19.7%, 배포 뒤 실측에서도 17.3% 작았습니다. 앱이 모델(ONNX)을 받아 휴대폰에서 계산하는 것을 기본으로 하고, AI 도구가 부를 수 있게 MCP 도구로도 내놓았습니다. 개발은 Claude Code 를 팀장으로 두고 하위 에이전트에게 구현을 나눠 맡기는 방식으로 지시했고, 저는 방향 결정 · 서버와 키 준비 · 승인 · 검수를 맡았습니다.',
-      url: 'https://github.com/majoongcheon/D_bus_eta_aws',
+      // 저장소가 비공개라 방문자에게 404 가 나와 url 을 넣지 않는다
       serviceUrl: 'https://busya.eta.pyhub.kr',
       tags: ['AWS Lightsail', 'GitHub Actions', 'Docker', 'FastAPI', 'scikit-learn', 'ONNX', 'MCP', '개인'],
     },
@@ -260,7 +260,7 @@ export const profile: Profile = {
       affiliation: 'ABC 부트캠프 미니프로젝트3 · DL 모델 서빙 과정 · 3조 「풍악을 울려라」',
       description:
         '오선보와 정간보 사진 · PDF 를 인식해 악보 데이터로 바꾸고, 편집한 악보를 국악기 소리로 연주해 내려받게 하는 서비스의 1차 판입니다. 웹 화면 · 웹 서비스 · 공유 모듈은 Node.js 로, 모델 API 는 Python(uv)으로 나누고 MariaDB 와 pm2 로 구동했습니다. 실행 조건(운영체제 · 도구 · 인식 엔진과 FluidSynth 설치 절차)은 직접 정리했습니다. 발표한 코드로 구성한 서비스와 API 가 지금 AXCAMP 에서 운영되고 있습니다(가입 · 로그인 후 이용).',
-      url: 'https://github.com/majoongcheon/project2610',
+      // 저장소가 비공개라 방문자에게 404 가 나와 url 을 넣지 않는다
       serviceUrl: 'https://klassic.axcamp.com',
       galleryUrl: 'https://axcamp.com/gallery/p/2610-team3-klassic',
       tags: ['Node.js', 'Python', 'MariaDB', 'FluidSynth', 'pm2', '모델 서빙'],
